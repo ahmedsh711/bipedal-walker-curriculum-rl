@@ -1,0 +1,21 @@
+# Model weights and checkpoints — not required for submission
+models/
+logs/
+eval_logs/
+results/
+*.zip
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+
+# OS files
+.DS_Store
+Thumbs.db
